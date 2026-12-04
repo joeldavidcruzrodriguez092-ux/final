@@ -1,0 +1,139 @@
+{
+  "tokens": ["SPOT-2009", "BETA-0001", "MUSIC-123"],
+
+  "idiomas": {
+    "en": {
+      "etiqueta": "English",
+      "bandera": "./src/image/en.png",
+      "textos": {
+        "bannerTitulo": "A world of music",
+        "bannerSub": "Instant, simple and free",
+        "btnStart": "Get started",
+        "burbujaTitulo": "Why is Spotify not available in my country?",
+        "burbujaSub": "Click here to find out why…",
+        "noDisponible": "Not available in your country yet",
+        "modalTitulo": "Get started",
+        "modalIntro": "Spotify free is currently in an invitation-only beta, which means you need to have received an invitation token to access the service",
+        "tokenPh": "Enter your invitation token here",
+        "cancel": "Cancel",
+        "continuar": "Continue",
+        "noInvitado": "Not invited?",
+        "dosOpciones": "You have two options. If you just can't wait, you can pay to become a Spotify Premium member and get immediate access",
+        "buyPremium": "Buy premium",
+        "signupTexto": "Otherwise, sign up here if you would like us to send you an invite as soon as we are able to. Currently the waiting list is long. To get immediate access please buy <a href=\"#\">Spotify Premium</a>.",
+        "emailPh": "Enter your email here",
+        "signup": "Sign up",
+        "msgTokenVacio": "Enter your invitation token.",
+        "msgTokenOk": "Valid token. Welcome to Spotify!",
+        "msgTokenError": "Invalid token. Check it and try again.",
+        "msgEmailOk": "Done! We'll send you an invitation soon.",
+        "msgEmailError": "Enter a valid email.",
+        "buyAlert": "The Spotify Premium checkout would go here",
+        "cerrar": "Close",
+        "planAccion": "Get started",
+        "enConstruccion": "This page is not available yet.",
+        "porQueTexto": "Spotify needs a separate licensing agreement with record labels for each country. We are working on launching in more countries, so for now the service is only available in some of them.",
+        "copyright": "Copyright © 2007-2009 Spotify Ltd"
+      },
+      "planes": [
+        {
+          "id": "free",
+          "nombre": "Free",
+          "descripcion": "All the music – no cost",
+          "detalle": "Spotify Free is supported by short audio ads. During the beta it is available by invitation only.",
+          "caracteristicas": ["Stream all the music you want", "Short ads between songs", "Invitation token required"],
+          "precio": "Free"
+        },
+        {
+          "id": "daypass",
+          "nombre": "Day pass",
+          "descripcion": "24 hours ad-free",
+          "detalle": "Pay once and enjoy Spotify without ads for 24 hours.",
+          "caracteristicas": ["Ad-free for 24 hours", "No subscription", "Immediate access"],
+          "precio": "0.99 € per day"
+        },
+        {
+          "id": "premium",
+          "nombre": "Premium",
+          "descripcion": "Monthly subscription, no ads",
+          "detalle": "Subscribe to Spotify Premium for uninterrupted music and immediate access, with no invitation needed.",
+          "caracteristicas": ["No ads", "Immediate access, no invitation", "Cancel anytime"],
+          "precio": "9.99 € per month"
+        }
+      ],
+      "footer": [
+        { "titulo": "About", "links": ["What is Spotify?", "Contact", "Press", "Jobs"] },
+        { "titulo": "Account", "links": ["Overview", "Edit profile", "Share Spotify", "Subscription"] },
+        { "titulo": "Work with us", "links": ["Labels and artists", "Advertisers", "Partners"] },
+        { "titulo": "Legal", "links": ["Privacy policy", "End-user agreement", "Gift card terms and conditions"] }
+      ]
+    },
+
+    "es": {
+      "etiqueta": "Español",
+      "bandera": "./src/image/es.png",
+      "textos": {
+        "bannerTitulo": "Un mundo de música",
+        "bannerSub": "Instantáneo, simple y gratis",
+        "btnStart": "Comenzar",
+        "burbujaTitulo": "¿Por qué Spotify no está disponible en mi país?",
+        "burbujaSub": "Haz clic aquí para saber por qué…",
+        "noDisponible": "Aún no disponible en tu país",
+        "modalTitulo": "Comenzar",
+        "modalIntro": "Spotify Free está actualmente en una beta solo por invitación, lo que significa que necesitas haber recibido un token de invitación para acceder al servicio",
+        "tokenPh": "Escribe aquí tu token de invitación",
+        "cancel": "Cancelar",
+        "continuar": "Continuar",
+        "noInvitado": "¿No tienes invitación?",
+        "dosOpciones": "Tienes dos opciones. Si no puedes esperar, puedes pagar para ser miembro de Spotify Premium y obtener acceso inmediato",
+        "buyPremium": "Comprar Premium",
+        "signupTexto": "Si no, regístrate aquí si quieres que te enviemos una invitación apenas podamos. Por ahora la lista de espera es larga. Para acceso inmediato, compra <a href=\"#\">Spotify Premium</a>.",
+        "emailPh": "Escribe aquí tu correo",
+        "signup": "Registrarme",
+        "msgTokenVacio": "Escribe tu token de invitación.",
+        "msgTokenOk": "Token válido. ¡Bienvenido a Spotify!",
+        "msgTokenError": "Token inválido. Revisa e intenta de nuevo.",
+        "msgEmailOk": "¡Listo! Te enviaremos una invitación pronto.",
+        "msgEmailError": "Escribe un correo válido.",
+        "buyAlert": "Aquí iría la compra de Spotify Premium",
+        "cerrar": "Cerrar",
+        "planAccion": "Comenzar",
+        "enConstruccion": "Esta página aún no está disponible.",
+        "porQueTexto": "Spotify necesita un acuerdo de licencia con las discográficas por cada país. Estamos trabajando para llegar a más países, así que por ahora el servicio solo está disponible en algunos.",
+        "copyright": "Copyright © 2007-2009 Spotify Ltd"
+      },
+      "planes": [
+        {
+          "id": "free",
+          "nombre": "Free",
+          "descripcion": "Toda la música, sin costo",
+          "detalle": "Spotify Free se financia con anuncios de audio cortos. Durante la beta solo está disponible por invitación.",
+          "caracteristicas": ["Escucha toda la música que quieras", "Anuncios cortos entre canciones", "Requiere token de invitación"],
+          "precio": "Gratis"
+        },
+        {
+          "id": "daypass",
+          "nombre": "Day pass",
+          "descripcion": "24 horas sin anuncios",
+          "detalle": "Paga una vez y disfruta Spotify sin anuncios durante 24 horas.",
+          "caracteristicas": ["Sin anuncios por 24 horas", "Sin suscripción", "Acceso inmediato"],
+          "precio": "0,99 € por día"
+        },
+        {
+          "id": "premium",
+          "nombre": "Premium",
+          "descripcion": "Suscripción mensual, sin anuncios",
+          "detalle": "Suscríbete a Spotify Premium para escuchar sin interrupciones y con acceso inmediato, sin necesidad de invitación.",
+          "caracteristicas": ["Sin anuncios", "Acceso inmediato, sin invitación", "Cancela cuando quieras"],
+          "precio": "9,99 € al mes"
+        }
+      ],
+      "footer": [
+        { "titulo": "Acerca de", "links": ["¿Qué es Spotify?", "Contacto", "Prensa", "Empleos"] },
+        { "titulo": "Cuenta", "links": ["Resumen", "Editar perfil", "Compartir Spotify", "Suscripción"] },
+        { "titulo": "Trabaja con nosotros", "links": ["Sellos y artistas", "Anunciantes", "Socios"] },
+        { "titulo": "Legal", "links": ["Política de privacidad", "Acuerdo de usuario final", "Términos de tarjetas de regalo"] }
+      ]
+    }
+  }
+}

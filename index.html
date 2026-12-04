@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify</title>
+  <link rel="stylesheet" href="./src/css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="./src/image/logo.png.png" alt="Spotify - Everyone Loves Music (Beta)">
+    </a>
+
+    <section class="banner">
+      <div class="mujer">
+        <img src="./src/image/gris.png.png" alt="">
+        <img class="verde" src="./src/image/verde.png.png" alt="Watch the video">
+      </div>
+
+      <div class="banner-texto">
+        <h2 data-i18n="bannerTitulo">A world of music</h2>
+        <p data-i18n="bannerSub">Instant, simple and free</p>
+      </div>
+
+      <button class="btn-start" id="btnStart"><strong data-i18n="btnStart">Get started</strong> <span>▶</span></button>
+    </section>
+  </header>
+
+  <main class="principal">
+    <button class="burbuja" id="btnPorQue">
+      <span class="burbuja-titulo" data-i18n="burbujaTitulo">Why is Spotify not available in my country?</span>
+      <span class="burbuja-sub" data-i18n="burbujaSub">Click here to find out why…</span>
+    </button>
+
+    <section class="planes" id="planes">
+        <section class="planes" id="planes">
+  <a href="#" class="plan" data-id="free">
+    <img src="./src/image/free.png.png" alt="Free">
+  </a>
+  <a href="#" class="plan" data-id="daypass">
+    <img src="./src/image/day,png.png" alt="Day pass">
+  </a>
+  <a href="#" class="plan" data-id="premium">
+    <img src="./src/image/premiun.png.png" alt="Premium">
+  </a>
+</section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-interno">
+      <!-- Las columnas se generan desde el JSON -->
+      <div class="footer-columnas" id="footerColumnas"></div>
+
+      <div class="footer-idioma">
+        <img id="bandera" src="./src/image/en.png" alt="">
+        <select id="selIdioma"></select>
+      </div>
+
+      <p class="copyright" data-i18n="copyright">Copyright © 2007-2009 Spotify Ltd</p>
+    </div>
+  </footer>
+  <div class="modal" id="modal">
+    <div class="modal-caja">
+      <h2 data-i18n="modalTitulo">Get started</h2>
+      <p data-i18n="modalIntro">Spotify free is currently in an invitation-only beta, which means you need to have received an invitation token to access the service</p>
+      <input type="text" id="token" placeholder="Enter your invitation token here" data-i18n-ph="tokenPh">
+      <div class="fila">
+        <button id="btnCancel" data-i18n="cancel">Cancel</button>
+        <button id="btnContinue" data-i18n="continuar">Continue</button>
+      </div>
+      <p class="msg" id="msgToken"></p>
+
+      <h3 data-i18n="noInvitado">Not invited?</h3>
+      <p data-i18n="dosOpciones">You have two options. If you just can't wait, you can pay to become a Spotify Premium member and get immediate access</p>
+      <div class="fila"><button id="btnBuy" data-i18n="buyPremium">Buy premium</button></div>
+
+      <p data-i18n="signupTexto">Otherwise, sign up here if you would like us to send you an invite as soon as we are able to. Currently the waiting list is long. To get immediate access please buy <a href="#">Spotify Premium</a>.</p>
+      <input type="email" id="email" placeholder="Enter your email here" data-i18n-ph="emailPh">
+      <div class="fila"><button id="btnSignup" data-i18n="signup">Sign up</button></div>
+      <p class="msg" id="msgEmail"></p>
+    </div>
+  </div>
+
+  <!-- ========== MODAL: INFO (planes, burbuja, footer) ========== -->
+  <div class="modal" id="modalInfo">
+    <div class="modal-caja">
+      <h2 id="infoTitulo"></h2>
+      <p id="infoTexto"></p>
+      <ul id="infoLista"></ul>
+      <p class="precio" id="infoPrecio"></p>
+      <div class="fila">
+        <button id="infoAccion"></button>
+        <button id="infoCerrar" data-i18n="cerrar">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./src/javascripy/script.js" defer></script>
+</body>
+</html>
