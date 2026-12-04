@@ -1,4 +1,11 @@
 :root {
+  color: #444;
+  color: #145a00;
+  background:#fff;
+  background: #e6e6e6;
+  color: crimson;
+  color: #e8630a;
+  background: linear-gradient(#aef050, #6acc00);
   --escala: 1.5;
   --margen-izq: 0px;
 }

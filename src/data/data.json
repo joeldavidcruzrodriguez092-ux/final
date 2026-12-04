@@ -4,7 +4,6 @@
   "idiomas": {
     "en": {
       "etiqueta": "English",
-      "bandera": "./src/image/en.png",
       "textos": {
         "bannerTitulo": "A world of music",
         "bannerSub": "Instant, simple and free",
