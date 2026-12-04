@@ -1,6 +1,6 @@
-
 :root {
   --escala: 1.5;
+  --margen-izq: 0px;
 }
 
 * { box-sizing: border-box; }
@@ -17,7 +17,7 @@ body {
   align-items: flex-start;
   gap: calc(15px * var(--escala));
   width: max-content;
-  margin: 0 auto;
+  margin: 0 0 0 var(--margen-izq);
   padding: calc(15px * var(--escala));
 }
 
@@ -26,6 +26,7 @@ body {
   width: calc(60px * var(--escala));
 }
 
+/* ===== BANNER ===== */
 .banner {
   position: relative;
   flex-shrink: 0;
@@ -98,7 +99,7 @@ body {
 .principal {
   position: relative;
   width: calc(573px * var(--escala));
-  margin: 0 auto;
+  margin: 0 0 0 var(--margen-izq);
   padding: 0 calc(15px * var(--escala)) 0 calc(90px * var(--escala));
 }
 
@@ -134,7 +135,6 @@ body {
 
 .planes {
   --recorte-arriba: 0;
-  position: relative;
   z-index: 1;
   width: calc(468px * var(--escala));
   margin-top: 0;
@@ -155,14 +155,14 @@ body {
   width: 100%;
   height: auto;
   margin-top: calc(var(--recorte-arriba) * -1px * var(--escala));
-  transition: filter 0.2s;
+  transition: transform 0.2s;
 }
 
 .plan + .plan::before {
   content: "";
   position: absolute;
   left: 0;
-  top: calc(30px * var(--escala));   /* empiezan debajo de la burbuja */
+  top: calc(30px * var(--escala));
   bottom: 0;
   width: 1px;
   background: #e6e6e6;
@@ -170,7 +170,14 @@ body {
 }
 
 .plan:hover img {
-  filter: brightness(0.85);
+  transform: scale(1.03);
+}
+
+.plan[data-id="daypass"] img {
+  margin-top: calc(31px * var(--escala));
+}
+.plan[data-id="premium"] img {
+  margin-top: calc(-8px * var(--escala));
 }
 
 .footer {
@@ -182,7 +189,7 @@ body {
 .footer-interno {
   position: relative;
   width: calc(573px * var(--escala));
-  margin: 0 auto;
+  margin: 0 0 0 var(--margen-izq);
   padding: calc(15px * var(--escala)) calc(15px * var(--escala)) calc(10px * var(--escala)) calc(90px * var(--escala));
 }
 
